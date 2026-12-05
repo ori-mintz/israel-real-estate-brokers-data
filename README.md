@@ -68,5 +68,12 @@ Israeli Ministry of Justice data.
 
 ## עדכון
 
-הקבצים נמשכים מ-https://realestateoffice.co.il/statistics ונדחפים לכאן אוטומטית.
-`refresh.sh` הוא הסקריפט שעושה את זה.
+הקבצים כאן הם צילום. תאריך הצילום של כל קובץ כתוב בשורות ההערה שבראשו, ועד שהרענון
+האוטומטי יופעל הם מתעדכנים ביד. הנתון החי תמיד נמצא ב-
+https://realestateoffice.co.il/statistics , ואפשר למשוך אותו משם ישירות:
+
+```
+curl https://realestateoffice.co.il/statistics/cities.csv
+curl https://realestateoffice.co.il/statistics/monthly.csv
+curl https://realestateoffice.co.il/statistics/exams.csv
+```
