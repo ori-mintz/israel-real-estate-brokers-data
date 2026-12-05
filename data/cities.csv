@@ -1,5 +1,5 @@
 ﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
-# צילום המאגר מיום: 2026-12-04
+# צילום המאגר מיום: 2026-12-05
 # מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
 # רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
 # הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
@@ -42,8 +42,8 @@ city,slug,brokers,url
 כרמיאל,karmiel,151,https://realestateoffice.co.il/city/karmiel
 קריית מוצקין,kiryat-motzkin,146,https://realestateoffice.co.il/city/kiryat-motzkin
 טבריה,tiberias,145,https://realestateoffice.co.il/city/tiberias
+רמלה,ramla,142,https://realestateoffice.co.il/city/ramla
 נתיבות,netivot,142,https://realestateoffice.co.il/city/netivot
-רמלה,ramla,141,https://realestateoffice.co.il/city/ramla
 נוף הגליל,nof-hagalil,140,https://realestateoffice.co.il/city/nof-hagalil
 מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
 נצרת,nazareth,129,https://realestateoffice.co.il/city/nazareth
@@ -52,7 +52,7 @@ city,slug,brokers,url
 גדרה,gedera,123,https://realestateoffice.co.il/city/gedera
 אור יהודה,or-yehuda,122,https://realestateoffice.co.il/city/or-yehuda
 כפר יונה,kfar-yona,121,https://realestateoffice.co.il/city/kfar-yona
-יהוד מונוסון,yehud,118,https://realestateoffice.co.il/city/yehud
+יהוד מונוסון,yehud,119,https://realestateoffice.co.il/city/yehud
 באר יעקב,beer-yaakov,116,https://realestateoffice.co.il/city/beer-yaakov
 לוד,lod,114,https://realestateoffice.co.il/city/lod
 גני תקווה,ganei-tikva,111,https://realestateoffice.co.il/city/ganei-tikva
