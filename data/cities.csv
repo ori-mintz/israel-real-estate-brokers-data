@@ -1,0 +1,91 @@
+﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
+# צילום המאגר מיום: 2026-12-04
+# מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
+# רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
+# הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
+city,slug,brokers,url
+תל אביב,tel-aviv,2356,https://realestateoffice.co.il/city/tel-aviv
+ירושלים,jerusalem,2006,https://realestateoffice.co.il/city/jerusalem
+נתניה,netanya,1023,https://realestateoffice.co.il/city/netanya
+ראשון לציון,rishon-lezion,949,https://realestateoffice.co.il/city/rishon-lezion
+חיפה,haifa,915,https://realestateoffice.co.il/city/haifa
+פתח תקווה,petah-tikva,837,https://realestateoffice.co.il/city/petah-tikva
+רמת גן,ramat-gan,784,https://realestateoffice.co.il/city/ramat-gan
+חולון,holon,718,https://realestateoffice.co.il/city/holon
+אשדוד,ashdod,606,https://realestateoffice.co.il/city/ashdod
+הרצליה,herzliya,606,https://realestateoffice.co.il/city/herzliya
+באר שבע,beer-sheva,525,https://realestateoffice.co.il/city/beer-sheva
+רעננה,raanana,501,https://realestateoffice.co.il/city/raanana
+אשקלון,ashkelon,475,https://realestateoffice.co.il/city/ashkelon
+רחובות,rehovot,443,https://realestateoffice.co.il/city/rehovot
+מודיעין,modiin,416,https://realestateoffice.co.il/city/modiin
+בת ים,bat-yam,394,https://realestateoffice.co.il/city/bat-yam
+בית שמש,beit-shemesh,352,https://realestateoffice.co.il/city/beit-shemesh
+כפר סבא,kfar-saba,350,https://realestateoffice.co.il/city/kfar-saba
+חדרה,hadera,348,https://realestateoffice.co.il/city/hadera
+אילת,eilat,337,https://realestateoffice.co.il/city/eilat
+בני ברק,bnei-brak,319,https://realestateoffice.co.il/city/bnei-brak
+רמת השרון,ramat-hasharon,319,https://realestateoffice.co.il/city/ramat-hasharon
+הוד השרון,hod-hasharon,274,https://realestateoffice.co.il/city/hod-hasharon
+גבעתיים,givatayim,267,https://realestateoffice.co.il/city/givatayim
+נהריה,nahariya,235,https://realestateoffice.co.il/city/nahariya
+ראש העין,rosh-haayin,208,https://realestateoffice.co.il/city/rosh-haayin
+עפולה,afula,190,https://realestateoffice.co.il/city/afula
+יבנה,yavne,178,https://realestateoffice.co.il/city/yavne
+קריית אתא,kiryat-ata,174,https://realestateoffice.co.il/city/kiryat-ata
+נס ציונה,nes-ziona,174,https://realestateoffice.co.il/city/nes-ziona
+קריית גת,kiryat-gat,168,https://realestateoffice.co.il/city/kiryat-gat
+פרדס חנה,pardes-hanna,165,https://realestateoffice.co.il/city/pardes-hanna
+קרית אונו,kiryat-ono,164,https://realestateoffice.co.il/city/kiryat-ono
+חריש,harish,159,https://realestateoffice.co.il/city/harish
+קריית ביאליק,kiryat-bialik,151,https://realestateoffice.co.il/city/kiryat-bialik
+כרמיאל,karmiel,151,https://realestateoffice.co.il/city/karmiel
+קריית מוצקין,kiryat-motzkin,146,https://realestateoffice.co.il/city/kiryat-motzkin
+טבריה,tiberias,145,https://realestateoffice.co.il/city/tiberias
+נתיבות,netivot,142,https://realestateoffice.co.il/city/netivot
+רמלה,ramla,141,https://realestateoffice.co.il/city/ramla
+נוף הגליל,nof-hagalil,140,https://realestateoffice.co.il/city/nof-hagalil
+מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
+נצרת,nazareth,129,https://realestateoffice.co.il/city/nazareth
+גבעת שמואל,givat-shmuel,129,https://realestateoffice.co.il/city/givat-shmuel
+זכרון יעקב,zichron-yaakov,128,https://realestateoffice.co.il/city/zichron-yaakov
+גדרה,gedera,123,https://realestateoffice.co.il/city/gedera
+אור יהודה,or-yehuda,122,https://realestateoffice.co.il/city/or-yehuda
+כפר יונה,kfar-yona,121,https://realestateoffice.co.il/city/kfar-yona
+יהוד מונוסון,yehud,118,https://realestateoffice.co.il/city/yehud
+באר יעקב,beer-yaakov,116,https://realestateoffice.co.il/city/beer-yaakov
+לוד,lod,114,https://realestateoffice.co.il/city/lod
+גני תקווה,ganei-tikva,111,https://realestateoffice.co.il/city/ganei-tikva
+מבשרת ציון,mevaseret-zion,105,https://realestateoffice.co.il/city/mevaseret-zion
+עכו,akko,104,https://realestateoffice.co.il/city/akko
+צפת,safed,102,https://realestateoffice.co.il/city/safed
+קריית ים,kiryat-yam,102,https://realestateoffice.co.il/city/kiryat-yam
+טירת כרמל,tirat-carmel,100,https://realestateoffice.co.il/city/tirat-carmel
+ביתר עילית,beitar-illit,98,https://realestateoffice.co.il/city/beitar-illit
+שוהם,shoham,96,https://realestateoffice.co.il/city/shoham
+אלעד,elad,89,https://realestateoffice.co.il/city/elad
+אור עקיבא,or-akiva,89,https://realestateoffice.co.il/city/or-akiva
+נשר,nesher,85,https://realestateoffice.co.il/city/nesher
+שדרות,sderot,81,https://realestateoffice.co.il/city/sderot
+גן יבנה,gan-yavne,78,https://realestateoffice.co.il/city/gan-yavne
+גבעת זאב,givat-zeev,74,https://realestateoffice.co.il/city/givat-zeev
+ערד,arad,71,https://realestateoffice.co.il/city/arad
+אבן יהודה,even-yehuda,71,https://realestateoffice.co.il/city/even-yehuda
+תל מונד,tel-mond,70,https://realestateoffice.co.il/city/tel-mond
+קיסריה,caesarea,68,https://realestateoffice.co.il/city/caesarea
+קריית מלאכי,kiryat-malachi,67,https://realestateoffice.co.il/city/kiryat-malachi
+יקנעם עילית,yokneam,67,https://realestateoffice.co.il/city/yokneam
+מגדל העמק,migdal-haemek,62,https://realestateoffice.co.il/city/migdal-haemek
+דימונה,dimona,62,https://realestateoffice.co.il/city/dimona
+אזור,azor,58,https://realestateoffice.co.il/city/azor
+אופקים,ofakim,58,https://realestateoffice.co.il/city/ofakim
+מזכרת בתיה,mazkeret-batya,56,https://realestateoffice.co.il/city/mazkeret-batya
+קריית שמונה,kiryat-shmona,55,https://realestateoffice.co.il/city/kiryat-shmona
+מודיעין עילית,modiin-illit,55,https://realestateoffice.co.il/city/modiin-illit
+קריית טבעון,kiryat-tivon,54,https://realestateoffice.co.il/city/kiryat-tivon
+בית שאן,beit-shean,51,https://realestateoffice.co.il/city/beit-shean
+רמת ישי,ramat-yishai,47,https://realestateoffice.co.il/city/ramat-yishai
+מיתר,meitar,45,https://realestateoffice.co.il/city/meitar
+אורנית,oranit,45,https://realestateoffice.co.il/city/oranit
+בית דגן,beit-dagan,42,https://realestateoffice.co.il/city/beit-dagan
+קדימה,kadima,42,https://realestateoffice.co.il/city/kadima
