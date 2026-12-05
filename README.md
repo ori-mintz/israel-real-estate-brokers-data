@@ -68,9 +68,13 @@ Israeli Ministry of Justice data.
 
 ## עדכון
 
-הקבצים כאן הם צילום. תאריך הצילום של כל קובץ כתוב בשורות ההערה שבראשו, ועד שהרענון
-האוטומטי יופעל הם מתעדכנים ביד. הנתון החי תמיד נמצא ב-
-https://realestateoffice.co.il/statistics , ואפשר למשוך אותו משם ישירות:
+הקבצים נמשכים אוטומטית פעם ביום מ-https://realestateoffice.co.il/statistics , דרך
+ה-workflow שב-[`.github/workflows/refresh.yml`](.github/workflows/refresh.yml). יום
+שבו לא השתנה דבר במקור אינו יוצר קומיט, כך שההיסטוריה כאן היא היסטוריה של שינויים
+אמיתיים במאגר ולא רשימת תאריכים. תאריך הצילום של כל קובץ כתוב גם בשורות ההערה
+שבראשו.
+
+את הנתון החי אפשר למשוך ישירות מהאתר בכל רגע:
 
 ```
 curl https://realestateoffice.co.il/statistics/cities.csv
