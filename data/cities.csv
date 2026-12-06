@@ -1,12 +1,12 @@
 ﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
-# צילום המאגר מיום: 2026-12-05
+# צילום המאגר מיום: 2026-12-06
 # מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
 # רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
 # הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
 city,slug,brokers,url
 תל אביב,tel-aviv,2356,https://realestateoffice.co.il/city/tel-aviv
 ירושלים,jerusalem,2006,https://realestateoffice.co.il/city/jerusalem
-נתניה,netanya,1023,https://realestateoffice.co.il/city/netanya
+נתניה,netanya,1022,https://realestateoffice.co.il/city/netanya
 ראשון לציון,rishon-lezion,949,https://realestateoffice.co.il/city/rishon-lezion
 חיפה,haifa,915,https://realestateoffice.co.il/city/haifa
 פתח תקווה,petah-tikva,837,https://realestateoffice.co.il/city/petah-tikva
@@ -47,8 +47,8 @@ city,slug,brokers,url
 נוף הגליל,nof-hagalil,140,https://realestateoffice.co.il/city/nof-hagalil
 מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
 נצרת,nazareth,129,https://realestateoffice.co.il/city/nazareth
+זכרון יעקב,zichron-yaakov,129,https://realestateoffice.co.il/city/zichron-yaakov
 גבעת שמואל,givat-shmuel,129,https://realestateoffice.co.il/city/givat-shmuel
-זכרון יעקב,zichron-yaakov,128,https://realestateoffice.co.il/city/zichron-yaakov
 גדרה,gedera,123,https://realestateoffice.co.il/city/gedera
 אור יהודה,or-yehuda,122,https://realestateoffice.co.il/city/or-yehuda
 כפר יונה,kfar-yona,121,https://realestateoffice.co.il/city/kfar-yona
