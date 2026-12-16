@@ -1,14 +1,14 @@
 ﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
-# צילום המאגר מיום: 2026-12-14
+# צילום המאגר מיום: 2026-12-15
 # מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
 # רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
 # הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
 city,slug,brokers,url
 תל אביב,tel-aviv,2368,https://realestateoffice.co.il/city/tel-aviv
-ירושלים,jerusalem,2014,https://realestateoffice.co.il/city/jerusalem
-נתניה,netanya,1028,https://realestateoffice.co.il/city/netanya
+ירושלים,jerusalem,2018,https://realestateoffice.co.il/city/jerusalem
+נתניה,netanya,1029,https://realestateoffice.co.il/city/netanya
 ראשון לציון,rishon-lezion,952,https://realestateoffice.co.il/city/rishon-lezion
-חיפה,haifa,919,https://realestateoffice.co.il/city/haifa
+חיפה,haifa,920,https://realestateoffice.co.il/city/haifa
 פתח תקווה,petah-tikva,839,https://realestateoffice.co.il/city/petah-tikva
 רמת גן,ramat-gan,788,https://realestateoffice.co.il/city/ramat-gan
 חולון,holon,719,https://realestateoffice.co.il/city/holon
@@ -24,12 +24,12 @@ city,slug,brokers,url
 חדרה,hadera,352,https://realestateoffice.co.il/city/hadera
 כפר סבא,kfar-saba,352,https://realestateoffice.co.il/city/kfar-saba
 אילת,eilat,338,https://realestateoffice.co.il/city/eilat
-בני ברק,bnei-brak,322,https://realestateoffice.co.il/city/bnei-brak
+בני ברק,bnei-brak,323,https://realestateoffice.co.il/city/bnei-brak
 רמת השרון,ramat-hasharon,319,https://realestateoffice.co.il/city/ramat-hasharon
 הוד השרון,hod-hasharon,275,https://realestateoffice.co.il/city/hod-hasharon
 גבעתיים,givatayim,268,https://realestateoffice.co.il/city/givatayim
 נהריה,nahariya,235,https://realestateoffice.co.il/city/nahariya
-ראש העין,rosh-haayin,208,https://realestateoffice.co.il/city/rosh-haayin
+ראש העין,rosh-haayin,209,https://realestateoffice.co.il/city/rosh-haayin
 עפולה,afula,190,https://realestateoffice.co.il/city/afula
 יבנה,yavne,179,https://realestateoffice.co.il/city/yavne
 קריית אתא,kiryat-ata,177,https://realestateoffice.co.il/city/kiryat-ata
@@ -42,16 +42,16 @@ city,slug,brokers,url
 קריית ביאליק,kiryat-bialik,152,https://realestateoffice.co.il/city/kiryat-bialik
 קריית מוצקין,kiryat-motzkin,147,https://realestateoffice.co.il/city/kiryat-motzkin
 טבריה,tiberias,145,https://realestateoffice.co.il/city/tiberias
-נתיבות,netivot,143,https://realestateoffice.co.il/city/netivot
+נתיבות,netivot,144,https://realestateoffice.co.il/city/netivot
 רמלה,ramla,142,https://realestateoffice.co.il/city/ramla
 נוף הגליל,nof-hagalil,141,https://realestateoffice.co.il/city/nof-hagalil
 מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
+זכרון יעקב,zichron-yaakov,130,https://realestateoffice.co.il/city/zichron-yaakov
 גבעת שמואל,givat-shmuel,130,https://realestateoffice.co.il/city/givat-shmuel
-זכרון יעקב,zichron-yaakov,129,https://realestateoffice.co.il/city/zichron-yaakov
 נצרת,nazareth,128,https://realestateoffice.co.il/city/nazareth
 גדרה,gedera,123,https://realestateoffice.co.il/city/gedera
+אור יהודה,or-yehuda,123,https://realestateoffice.co.il/city/or-yehuda
 כפר יונה,kfar-yona,122,https://realestateoffice.co.il/city/kfar-yona
-אור יהודה,or-yehuda,122,https://realestateoffice.co.il/city/or-yehuda
 יהוד מונוסון,yehud,119,https://realestateoffice.co.il/city/yehud
 באר יעקב,beer-yaakov,117,https://realestateoffice.co.il/city/beer-yaakov
 לוד,lod,115,https://realestateoffice.co.il/city/lod
