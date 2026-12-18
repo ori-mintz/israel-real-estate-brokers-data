@@ -1,13 +1,13 @@
 ﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
-# צילום המאגר מיום: 2026-12-16
+# צילום המאגר מיום: 2026-12-17
 # מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
 # רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
 # הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
 city,slug,brokers,url
-תל אביב,tel-aviv,2369,https://realestateoffice.co.il/city/tel-aviv
-ירושלים,jerusalem,2019,https://realestateoffice.co.il/city/jerusalem
-נתניה,netanya,1030,https://realestateoffice.co.il/city/netanya
-ראשון לציון,rishon-lezion,952,https://realestateoffice.co.il/city/rishon-lezion
+תל אביב,tel-aviv,2372,https://realestateoffice.co.il/city/tel-aviv
+ירושלים,jerusalem,2020,https://realestateoffice.co.il/city/jerusalem
+נתניה,netanya,1031,https://realestateoffice.co.il/city/netanya
+ראשון לציון,rishon-lezion,954,https://realestateoffice.co.il/city/rishon-lezion
 חיפה,haifa,921,https://realestateoffice.co.il/city/haifa
 פתח תקווה,petah-tikva,840,https://realestateoffice.co.il/city/petah-tikva
 רמת גן,ramat-gan,788,https://realestateoffice.co.il/city/ramat-gan
@@ -16,10 +16,10 @@ city,slug,brokers,url
 אשדוד,ashdod,607,https://realestateoffice.co.il/city/ashdod
 באר שבע,beer-sheva,526,https://realestateoffice.co.il/city/beer-sheva
 רעננה,raanana,506,https://realestateoffice.co.il/city/raanana
-אשקלון,ashkelon,477,https://realestateoffice.co.il/city/ashkelon
+אשקלון,ashkelon,476,https://realestateoffice.co.il/city/ashkelon
 רחובות,rehovot,445,https://realestateoffice.co.il/city/rehovot
 מודיעין,modiin,417,https://realestateoffice.co.il/city/modiin
-בת ים,bat-yam,398,https://realestateoffice.co.il/city/bat-yam
+בת ים,bat-yam,399,https://realestateoffice.co.il/city/bat-yam
 בית שמש,beit-shemesh,353,https://realestateoffice.co.il/city/beit-shemesh
 חדרה,hadera,352,https://realestateoffice.co.il/city/hadera
 כפר סבא,kfar-saba,352,https://realestateoffice.co.il/city/kfar-saba
@@ -34,10 +34,10 @@ city,slug,brokers,url
 יבנה,yavne,179,https://realestateoffice.co.il/city/yavne
 קריית אתא,kiryat-ata,177,https://realestateoffice.co.il/city/kiryat-ata
 נס ציונה,nes-ziona,175,https://realestateoffice.co.il/city/nes-ziona
-קריית גת,kiryat-gat,168,https://realestateoffice.co.il/city/kiryat-gat
+קריית גת,kiryat-gat,169,https://realestateoffice.co.il/city/kiryat-gat
 קרית אונו,kiryat-ono,165,https://realestateoffice.co.il/city/kiryat-ono
 פרדס חנה,pardes-hanna,165,https://realestateoffice.co.il/city/pardes-hanna
-חריש,harish,160,https://realestateoffice.co.il/city/harish
+חריש,harish,161,https://realestateoffice.co.il/city/harish
 כרמיאל,karmiel,153,https://realestateoffice.co.il/city/karmiel
 קריית ביאליק,kiryat-bialik,152,https://realestateoffice.co.il/city/kiryat-bialik
 קריית מוצקין,kiryat-motzkin,147,https://realestateoffice.co.il/city/kiryat-motzkin
@@ -46,8 +46,8 @@ city,slug,brokers,url
 רמלה,ramla,142,https://realestateoffice.co.il/city/ramla
 נוף הגליל,nof-hagalil,141,https://realestateoffice.co.il/city/nof-hagalil
 מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
+גבעת שמואל,givat-shmuel,131,https://realestateoffice.co.il/city/givat-shmuel
 זכרון יעקב,zichron-yaakov,130,https://realestateoffice.co.il/city/zichron-yaakov
-גבעת שמואל,givat-shmuel,130,https://realestateoffice.co.il/city/givat-shmuel
 נצרת,nazareth,128,https://realestateoffice.co.il/city/nazareth
 גדרה,gedera,123,https://realestateoffice.co.il/city/gedera
 אור יהודה,or-yehuda,123,https://realestateoffice.co.il/city/or-yehuda
@@ -61,14 +61,14 @@ city,slug,brokers,url
 קריית ים,kiryat-yam,103,https://realestateoffice.co.il/city/kiryat-yam
 צפת,safed,102,https://realestateoffice.co.il/city/safed
 טירת כרמל,tirat-carmel,100,https://realestateoffice.co.il/city/tirat-carmel
-ביתר עילית,beitar-illit,98,https://realestateoffice.co.il/city/beitar-illit
+ביתר עילית,beitar-illit,99,https://realestateoffice.co.il/city/beitar-illit
 שוהם,shoham,96,https://realestateoffice.co.il/city/shoham
 אלעד,elad,89,https://realestateoffice.co.il/city/elad
 אור עקיבא,or-akiva,89,https://realestateoffice.co.il/city/or-akiva
 נשר,nesher,86,https://realestateoffice.co.il/city/nesher
 שדרות,sderot,81,https://realestateoffice.co.il/city/sderot
 גן יבנה,gan-yavne,78,https://realestateoffice.co.il/city/gan-yavne
-גבעת זאב,givat-zeev,75,https://realestateoffice.co.il/city/givat-zeev
+גבעת זאב,givat-zeev,76,https://realestateoffice.co.il/city/givat-zeev
 ערד,arad,72,https://realestateoffice.co.il/city/arad
 אבן יהודה,even-yehuda,71,https://realestateoffice.co.il/city/even-yehuda
 תל מונד,tel-mond,70,https://realestateoffice.co.il/city/tel-mond
