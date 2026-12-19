@@ -1,13 +1,13 @@
 ﻿# מדריך המתווכים, מתווכי מקרקעין מורשים לפי עיר
-# צילום המאגר מיום: 2026-12-17
+# צילום המאגר מיום: 2026-12-18
 # מקור: מאגר המתווכים במקרקעין, משרד המשפטים, דרך data.gov.il
 # רישיון: CC BY 4.0. בשימוש יש לציין: מדריך המתווכים, realestateoffice.co.il
 # הרישום במאגר הוא לפי עיר המגורים של המתווך ולא לפי כתובת המשרד.
 city,slug,brokers,url
 תל אביב,tel-aviv,2372,https://realestateoffice.co.il/city/tel-aviv
 ירושלים,jerusalem,2020,https://realestateoffice.co.il/city/jerusalem
-נתניה,netanya,1031,https://realestateoffice.co.il/city/netanya
-ראשון לציון,rishon-lezion,954,https://realestateoffice.co.il/city/rishon-lezion
+נתניה,netanya,1030,https://realestateoffice.co.il/city/netanya
+ראשון לציון,rishon-lezion,955,https://realestateoffice.co.il/city/rishon-lezion
 חיפה,haifa,921,https://realestateoffice.co.il/city/haifa
 פתח תקווה,petah-tikva,840,https://realestateoffice.co.il/city/petah-tikva
 רמת גן,ramat-gan,788,https://realestateoffice.co.il/city/ramat-gan
@@ -16,18 +16,18 @@ city,slug,brokers,url
 אשדוד,ashdod,607,https://realestateoffice.co.il/city/ashdod
 באר שבע,beer-sheva,526,https://realestateoffice.co.il/city/beer-sheva
 רעננה,raanana,506,https://realestateoffice.co.il/city/raanana
-אשקלון,ashkelon,476,https://realestateoffice.co.il/city/ashkelon
+אשקלון,ashkelon,477,https://realestateoffice.co.il/city/ashkelon
 רחובות,rehovot,445,https://realestateoffice.co.il/city/rehovot
 מודיעין,modiin,417,https://realestateoffice.co.il/city/modiin
-בת ים,bat-yam,399,https://realestateoffice.co.il/city/bat-yam
-בית שמש,beit-shemesh,353,https://realestateoffice.co.il/city/beit-shemesh
+בת ים,bat-yam,401,https://realestateoffice.co.il/city/bat-yam
+בית שמש,beit-shemesh,354,https://realestateoffice.co.il/city/beit-shemesh
 חדרה,hadera,352,https://realestateoffice.co.il/city/hadera
 כפר סבא,kfar-saba,352,https://realestateoffice.co.il/city/kfar-saba
 אילת,eilat,338,https://realestateoffice.co.il/city/eilat
 בני ברק,bnei-brak,323,https://realestateoffice.co.il/city/bnei-brak
 רמת השרון,ramat-hasharon,319,https://realestateoffice.co.il/city/ramat-hasharon
 הוד השרון,hod-hasharon,275,https://realestateoffice.co.il/city/hod-hasharon
-גבעתיים,givatayim,269,https://realestateoffice.co.il/city/givatayim
+גבעתיים,givatayim,270,https://realestateoffice.co.il/city/givatayim
 נהריה,nahariya,236,https://realestateoffice.co.il/city/nahariya
 ראש העין,rosh-haayin,209,https://realestateoffice.co.il/city/rosh-haayin
 עפולה,afula,190,https://realestateoffice.co.il/city/afula
@@ -42,7 +42,7 @@ city,slug,brokers,url
 קריית ביאליק,kiryat-bialik,152,https://realestateoffice.co.il/city/kiryat-bialik
 קריית מוצקין,kiryat-motzkin,147,https://realestateoffice.co.il/city/kiryat-motzkin
 טבריה,tiberias,145,https://realestateoffice.co.il/city/tiberias
-נתיבות,netivot,144,https://realestateoffice.co.il/city/netivot
+נתיבות,netivot,145,https://realestateoffice.co.il/city/netivot
 רמלה,ramla,142,https://realestateoffice.co.il/city/ramla
 נוף הגליל,nof-hagalil,141,https://realestateoffice.co.il/city/nof-hagalil
 מעלה אדומים,maale-adumim,134,https://realestateoffice.co.il/city/maale-adumim
@@ -58,7 +58,7 @@ city,slug,brokers,url
 גני תקווה,ganei-tikva,112,https://realestateoffice.co.il/city/ganei-tikva
 עכו,akko,107,https://realestateoffice.co.il/city/akko
 מבשרת ציון,mevaseret-zion,105,https://realestateoffice.co.il/city/mevaseret-zion
-קריית ים,kiryat-yam,103,https://realestateoffice.co.il/city/kiryat-yam
+קריית ים,kiryat-yam,104,https://realestateoffice.co.il/city/kiryat-yam
 צפת,safed,102,https://realestateoffice.co.il/city/safed
 טירת כרמל,tirat-carmel,100,https://realestateoffice.co.il/city/tirat-carmel
 ביתר עילית,beitar-illit,99,https://realestateoffice.co.il/city/beitar-illit
@@ -71,7 +71,7 @@ city,slug,brokers,url
 גבעת זאב,givat-zeev,76,https://realestateoffice.co.il/city/givat-zeev
 ערד,arad,72,https://realestateoffice.co.il/city/arad
 אבן יהודה,even-yehuda,71,https://realestateoffice.co.il/city/even-yehuda
-תל מונד,tel-mond,70,https://realestateoffice.co.il/city/tel-mond
+תל מונד,tel-mond,71,https://realestateoffice.co.il/city/tel-mond
 קיסריה,caesarea,68,https://realestateoffice.co.il/city/caesarea
 יקנעם עילית,yokneam,68,https://realestateoffice.co.il/city/yokneam
 קריית מלאכי,kiryat-malachi,67,https://realestateoffice.co.il/city/kiryat-malachi
